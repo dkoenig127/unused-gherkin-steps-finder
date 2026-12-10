@@ -15,6 +15,7 @@ Wichtig: Bei dynamischen Expressions oder unbekannten benutzerdefinierten Parame
 ## Installation
 
 Führe im Projektverzeichnis aus:
+`
 npm install --save-dev \
   typescript \
   tsx \
@@ -22,15 +23,17 @@ npm install --save-dev \
   @cucumber/gherkin \
   @cucumber/messages \
   @cucumber/cucumber-expressions
+`
 
 ## Integration in package.json
-
+`
 {
   "scripts": {
     "check:unused-steps": "tsx scripts/check-unused-steps.ts",
     "check:unused-steps:ci": "tsx scripts/check-unused-steps.ts --fail-on-unused"
   }
 }
+`
 
 ## Ausführung 
 
