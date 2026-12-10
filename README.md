@@ -53,8 +53,6 @@ tests/steps/login.steps.ts:24
 tests/steps/customer.steps.ts:67
   When("the customer is deleted")
 
-## CI-Integration
-
 ## Exit-Codes:
 
 Code	Bedeutung
